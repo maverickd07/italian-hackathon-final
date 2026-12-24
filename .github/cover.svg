@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="248" viewBox="0 0 1120 248" role="img" aria-labelledby="title">
+<title id="title">Relay CRM — From legacy records to a working CRM</title>
+<defs><linearGradient id="navy" x2="1" y2=".3"><stop stop-color="#0b182c"/><stop offset="1" stop-color="#12354b"/></linearGradient>
+<linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" x2="540" y1="0" y2="35"><stop stop-color="#65baff" stop-opacity="0"/><stop offset=".34" stop-color="#66b9ff"/><stop offset="1" stop-color="#6ff2d2"/></linearGradient>
+<clipPath id="frame"><rect width="1120" height="248" rx="18"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1120" height="248" fill="url(#navy)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(600 0) scale(0.963 1)"><path d="M144 182 L335 134 526 182 335 230Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.28"/>
+<path d="M144 175.4 L335 127.4 526 175.4 335 223.4Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.317"/>
+<path d="M144 168.8 L335 120.8 526 168.8 335 216.8Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.354"/>
+<path d="M144 162.2 L335 114.2 526 162.2 335 210.2Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.392"/>
+<path d="M144 155.6 L335 107.6 526 155.6 335 203.6Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.429"/>
+<path d="M144 148.9 L335 100.9 526 148.9 335 196.9Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.466"/>
+<path d="M144 142.3 L335 94.3 526 142.3 335 190.3Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.503"/>
+<path d="M144 135.7 L335 87.7 526 135.7 335 183.7Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.541"/>
+<path d="M144 129.1 L335 81.1 526 129.1 335 177.1Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.578"/>
+<path d="M144 122.5 L335 74.5 526 122.5 335 170.5Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.615"/>
+<path d="M144 115.9 L335 67.9 526 115.9 335 163.9Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.652"/>
+<path d="M144 109.3 L335 61.3 526 109.3 335 157.3Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.689"/>
+<path d="M144 102.7 L335 54.7 526 102.7 335 150.7Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.727"/>
+<path d="M144 96.1 L335 48.1 526 96.1 335 144.1Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.764"/>
+<path d="M144 89.4 L335 41.4 526 89.4 335 137.4Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.801"/>
+<path d="M144 82.8 L335 34.8 526 82.8 335 130.8Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.838"/>
+<path d="M144 76.2 L335 28.2 526 76.2 335 124.2Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.876"/>
+<path d="M144 69.6 L335 21.6 526 69.6 335 117.6Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.913"/>
+<path d="M144 63 L335 15 526 63 335 111Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.95"/></g>
+<g font-family="Helvetica, Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="50" y="59" font-size="16" font-weight="700" letter-spacing="3.6" fill="#79e4d3">DATA ENGINEERING</text>
+<text x="46" y="143" font-size="72" font-weight="700" letter-spacing="-2.3" fill="#f3f8ff">Relay CRM</text>
+<text x="50" y="198" font-size="30" fill="#bdd5e9">From legacy records to a working CRM</text>
+</g></g>
+</svg>
